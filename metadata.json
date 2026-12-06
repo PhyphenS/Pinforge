@@ -1,0 +1,6 @@
+{
+  "name": "PinForge",
+  "description": "A roguelike arcade pinball game featuring procedural tables, boss cores, and synergistic power-up relic drafts.",
+  "requestFramePermissions": [],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}

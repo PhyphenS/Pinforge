@@ -1,0 +1,37 @@
+<resources>
+    <string name="app_name">PinForge</string>
+    <string name="tagline">ROGUELIKE ARCADE PINBALL</string>
+    <string name="action_launch_run">LAUNCH RUN</string>
+    <string name="action_codex">RELIC CODEX</string>
+    <string name="action_how_to_play">CONTROLS</string>
+    <string name="action_resume">RESUME</string>
+    <string name="action_restart_run">NEW RUN</string>
+    <string name="action_return_hangar">HANGAR</string>
+    <string name="action_reroll">REROLL</string>
+    <string name="action_nudge">NUDGE</string>
+    <string name="action_launch">LAUNCH</string>
+    <string name="label_best_score">BEST SCORE</string>
+    <string name="label_deepest_floor">MAX FLOOR</string>
+    <string name="label_runs_played">RUNS</string>
+    <string name="label_select_frame">CHOOSE PINBALL FRAME</string>
+    <string name="label_floor_cleared">FLOOR CLEARED</string>
+    <string name="label_boss_defeated">BOSS SHATTERED</string>
+    <string name="label_draft_title">FORGE A RELIC</string>
+    <string name="label_draft_subtitle">Choose 1 power-up to carry into the next procedural table</string>
+    <string name="label_run_ended">RUN COMPLETE</string>
+    <string name="label_new_record">NEW RECORD</string>
+    <string name="label_paused">TABLE PAUSED</string>
+    <string name="label_sound">Arcade Audio</string>
+    <string name="label_haptics">Tactile Haptics</string>
+    <string name="cd_pause">Pause game</string>
+    <string name="cd_relics">View active relics</string>
+    <string name="cd_sound_toggle">Toggle arcade sound effects</string>
+    <string name="cd_music_toggle">Toggle chiptune background music</string>
+    <string name="cd_haptics_toggle">Toggle haptic feedback</string>
+    <string name="cd_close">Close</string>
+    <string name="cd_title_hero">PinForge cyber-arcane pinball cabinet</string>
+    <string name="cd_left_flipper">Left flipper control</string>
+    <string name="cd_right_flipper">Right flipper control</string>
+    <string name="cd_nudge">Nudge table</string>
+    <string name="cd_plunger">Pull and release plunger to launch ball</string>
+</resources>
